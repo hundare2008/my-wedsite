@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>makeup artist vandana Hundare</title>
+  <meta name="description" content="GlamByYou — Professional bridal, editorial and special-event makeup by Yash Hundare. In-studio and on-location services in Pune. Book a trial or consultation." />
+  <meta name="keywords" content="makeup artist, bridal makeup, Pune makeup artist, bridal MUA, photoshoot makeup" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#c5308b;--accent-2:#ff7ab6;--bg:#fbf8fb;--muted:#6b6b6b;--card:#ffffff;--maxw:1100px}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Montserrat, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;background:var(--bg);color:#111}
+    a{color:inherit}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 18px}
+
+    /* NAV */
+    header{background:linear-gradient(180deg, rgba(197,48,139,0.06), transparent);backdrop-filter:blur(4px);}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .brand .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#ffd7ea,#ffb3db);display:flex;align-items:center;justify-content:center;font-weight:700;color:#6a0730;font-family:'Playfair Display', serif}
+    nav a{margin-left:18px;text-decoration:none;font-weight:600;color:#222}
+    .cta{display:flex;gap:10px}
+    .btn{padding:10px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+    .eyebrow{color:var(--accent);font-weight:700;font-size:13px}
+    h1{font-family:'Playfair Display', serif;font-size:40px;margin:8px 0 12px}
+    p.lead{color:var(--muted);line-height:1.6}
+
+    /* SERVICES */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 28px rgba(16,16,16,0.06)}
+    .card h3{margin:0 0 6px}
+    .price{color:var(--accent);font-weight:800}
+
+    /* GALLERY */
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px;display:block}
+
+    /* ABOUT */
+    .about{display:grid;grid-template-columns:1fr 380px;gap:20px;align-items:start;margin:36px 0}
+    .about .bio{background:var(--card);padding:20px;border-radius:12px}
+
+    /* TESTIMONIALS */
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+    /* CONTACT */
+    .contact{display:grid;grid-template-columns:1fr 360px;gap:22px;margin:36px 0}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #eee;font-size:14px}
+    textarea{min-height:120px}
+
+    footer{padding:22px 0;color:var(--muted);border-top:1px solid rgba(0,0,0,0.04)}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .about{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .testimonials{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+      nav a{display:none}
+    }
+    @media (max-width:520px){
+      h1{font-size:28px}
+      .gallery img{height:120px}
+      .brand .logo{width:48px;height:48px}
+    }
+  </style>
+  <!-- Structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GlamByYou",
+    "image": "https://example.com/hero.jpg",
+    "@id": "",
+    "url": "https://glambyyou.example",
+    "telephone": "+919876543210",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pune",
+      "addressCountry": "IN"
+    },
+    "priceRange": "₹₹"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">VH</div>
+        <div>
+          <div style="font-weight:800">makeupartist vandana hundare</div>
+          <div style="font-size:12px;color:var(--muted)">Bridal • Editorial • Events</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cta">
+        <a class="btn btn-ghost" href="tel:+919921166303">Call</a>
+        <a class="btn btn-primary" href="#contact">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Professional Makeup Artist</div>
+        <h1>makeup artist vandana hundare</h1>
+        <p class="lead">I specialise in natural-to-glam bridal looks, photoshoot makeup and editorial styling. Based in Pune, available for destination weddings and shoots with an emphasis on skin, colour and lasting finish.</p>
+
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#contact">Book a Trial</a>
+          <a class="btn btn-ghost" href="#portfolio">View Portfolio</a>
+        </div>
+
+        <div class="services" style="margin-top:26px">
+          <div class="card"><h3>Bridal Makeup</h3><p class="price">From ₹5,000</p><p style="color:var(--muted)">Full-day bridal service, touch-ups and a pre-wedding trial.</p></div>
+          <div class="card"><h3>Party & Events</h3><p class="price">From ₹3,500</p><p style="color:var(--muted)">Event makeup for engagement, reception and parties.</p></div>
+          <div class="card"><h3>Photoshoots</h3><p class="price">From ₹1,500</p><p style="color:var(--muted)">Editorial, portfolio and commercial looks.</p></div>
+        </div>
+      </div>
+
+      <aside class="card" 
+        <img src="<a href="https://ibb.co/Cs94Sf0s"><img src="https://i.ibb.co/0V91zxJV/Whats-App-Image-2025-12-03-at-19-24-37-e1ad2b4d.jpg" alt="Whats-App-Image-2025-12-03-at-19-24-37-e1ad2b4d" border="0"></a>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div style="font-weight:800">vandana hundare</div>
+            <div style="font-size:13px;color:var(--muted)">Lead Makeup Artist</div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-weight:800">4.9 ★</div>
+            <div style="font-size:12px;color:var(--muted)">120+ reviews</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="portfolio">
+  <h2>Portfolio</h2>
+  <p style="color:var(--muted)">Recent work — click to enlarge.</p>
+
+  <div class="gallery">
+
+ <img src="https://i.ibb.co/rKzfNnfy/Whats-App-Image-2025-12-03-at-19-3957071da.jpg"
+     alt="Portfolio Photo"
+     style="width:100%; height:300px; object-fit:cover; object-position:center 20%; border-radius:10px;">
+
+<img src="https://i.ibb.co/d0fV7gVt/Whats-App-Image-2025-12-03-at-19-37-59-ec5b2aad.jpg"
+     alt="Portfolio Photo"
+     style="width:100%; height:300px; object-fit:cover; object-position:center 20%; border-radius:10px;">
+
+<img src="https://i.ibb.co/3mVkbxx0/Whats-App-Image-2025-12-03-at-19-39-38-63ed9672.jpg"
+     alt="Portfolio Photo"
+     style="width:100%; height:300px; object-fit:cover; object-position:center 20%; border-radius:10px;">
+
+<img src="https://i.ibb.co/tyyqpNF/Whats-App-Image-2025-12-03-at-19-39-38-a722e167.jpg"
+     alt="Portfolio Photo"
+     style="width:100%; height:300px; object-fit:cover; object-position:center 20%; border-radius:10px;">
+
+  </div>
+</section>
+
+
+    <section id="about" class="about">
+      <div class="bio card">
+        <h3>About vandana </h3>
+        <p style="color:var(--muted)">vandana hundare is a professional makeup artist with expertise in bridal, editorial and special-event makeup. With a focus on skin-first techniques and long-wear finishes,vandana creates personalised looks that photograph beautifully.</p>
+        <ul style="color:var(--muted)">
+          <li>10+ years experience</li>
+          <li>Certified in HD & all makeup </li>
+          <li>Travels for destination weddings</li>
+        </ul>
+      </div>
+
+      <aside class="card" style="padding:18px">
+        <h3>Studio & Rates</h3>
+        <p style="color:var(--muted)">In-studio appointments available. Travel and on-location packages available — please enquire for a custom quote.</p>
+        <p style="margin-top:12px"><strong>Phone:</strong> +91 99211 66303<br><strong>Email:</strong> vanadanahundare72@gmail.com</p>
+      </aside>
+    </section>
+
+    <section id="testimonials">
+      <h2>Client Reviews</h2>
+      <div class="testimonials">
+        <div class="card"><strong>Riya — Bride</strong><p style="color:var(--muted)">"Flawless makeup that lasted my whole wedding day. vandana is a magician!"</p></div>
+        <div class="card"><strong>Neha — Photoshoot</strong><p style="color:var(--muted)">"Creative and comfortable to work with. Loved the final images."</p></div>
+        <div class="card"><strong>Alisha — Party</strong><p style="color:var(--muted)">"Quick and professional — everyone asked who did my makeup."</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & Booking</h2>
+      <div class="contact">
+        <div>
+          <!-- Example: Formspree integration — replace ACTION with your form endpoint -->
+          <form id="contactForm" action="https://formspree.io/f/yourFormID" method="POST">
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone" required>
+            <select name="service">
+              <option value="bridal">Bridal Makeup</option>
+              <option value="engagement">Engagement / Party</option>
+              <option value="photoshoot">Photoshoot / Editorial</option>
+            </select>
+            <textarea name="message" placeholder="Preferred date, location & details"></textarea>
+            <button class="btn btn-primary" type="submit">Send Request</button>
+            <p style="color:var(--muted);font-size:13px;margin-top:8px">You will receive a confirmation email after submitting.</p>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h3>Quick Contact</h3>
+          <p style="color:var(--muted)">Call or WhatsApp for urgent bookings.</p>
+          <p style="margin-top:8px"><strong>Phone:</strong> <a href="tel:+919921166303">+919921166303</a><br><strong>Email:</strong> <a href="mailto:vanadanahundare72@gmail.com">vanadanahundare72@gmail.com</a></p>
+          <div style="margin-top:12px">
+            <strong>Follow</strong>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <a href="#">Instagram</a>
+              <a href="#">Facebook</a>
+              <a href="#">WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>© 2025 makeupartistvandanahundare — All rights reserved</div>
+      <div style="color:var(--muted);font-size:13px">Designed for mobile & SEO</div>
+    </div>
+  </footer>
+
+  <script>
+    function openLightbox(src){
+      const lb = document.createElement('div')
+      lb.style.position = 'fixed'
+      lb.style.inset = 0
+      lb.style.background = 'rgba(0,0,0,0.85)'
+      lb.style.display = 'flex'
+      lb.style.alignItems = 'center'
+      lb.style.justifyContent = 'center'
+      lb.style.zIndex = 9999
+      lb.innerHTML = `<img src="${src}" style="max-width:92%; max-height:92%; border-radius:10px"/>`
+      lb.onclick = ()=> lb.remove()
+      document.body.appendChild(lb)
+    }
+
+    // Optional: intercept form submit to show a quick client-side confirmation
+    document.getElementById('contactForm')?.addEventListener('submit', function(e){
+      // let the form submit normally to the configured endpoint (e.g. Formspree)
+      setTimeout(()=> alert('Thanks! Your request was sent. We will contact you shortly.'), 500)
+    })
+  </script>
+</body>
+</html>
